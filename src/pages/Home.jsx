@@ -76,9 +76,15 @@ export const Home = () => {
                   Discover the joy of drawing and painting in a creative environment that encourages imagination, artistic skills and self-expression.
                 </p>
 
-                <div className="flex flex-col sm:flex-row flex-wrap gap-3.5 w-full sm:w-auto">
+                <div className="flex flex-col sm:flex-row flex-wrap gap-3 w-full sm:w-auto">
                   <Link to="/courses" className="btn-primary w-full sm:w-auto">
                     Explore Our Classes <ArrowRight size={15} />
+                  </Link>
+                  <Link
+                    to="/commission"
+                    className="btn-primary w-full sm:w-auto !bg-[#46205E] hover:!bg-[#331547] !shadow-[0_10px_22px_-8px_rgba(70,32,94,0.45)]"
+                  >
+                    Order Now <ArrowRight size={15} />
                   </Link>
                   <Link to="/join" className="btn-secondary w-full sm:w-auto">
                     Enquire Now

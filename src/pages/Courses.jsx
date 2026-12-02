@@ -21,37 +21,37 @@ export const Courses = () => {
       <div
         className={`h-full rounded-3xl shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-hover)] transition-all duration-200 hover:-translate-y-1 flex flex-col overflow-hidden bg-white ${
           course.isCert
-            ? 'border-2 border-[#C49A55]/60'
-            : 'border border-[#B7A1CC]/40'
+            ? 'border-2 border-[#C9A0DC]/60'
+            : 'border border-[#C9A0DC]/40'
         }`}
       >
         <div className="p-6 sm:p-7 flex-grow flex flex-col gap-4">
           <div
             className={`w-11 h-11 rounded-2xl flex items-center justify-center shrink-0 border ${
               course.isCert
-                ? 'bg-[#C49A55]/15 text-[#825e21] border-[#C49A55]/40'
-                : 'bg-[#F2EDF7] text-[#9B1843] border-[#B7A1CC]/40'
+                ? 'bg-[#C9A0DC]/15 text-[#825e21] border-[#C9A0DC]/40'
+                : 'bg-[#F3EBF7] text-[#853DA6] border-[#C9A0DC]/40'
             }`}
           >
             {COURSE_ICONS[course.iconKey]}
           </div>
 
-          <h3 className="text-xl font-bold leading-snug font-serif text-[#493449]">
+          <h3 className="text-xl font-bold leading-snug font-serif text-[#2E193B]">
             {course.name}
           </h3>
 
-          <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full w-fit text-[11px] font-bold uppercase tracking-wider bg-[#F2EDF7] text-[#9B1843]">
+          <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full w-fit text-[11px] font-bold uppercase tracking-wider bg-[#F3EBF7] text-[#853DA6]">
             <span>{course.duration}</span>
             <span aria-hidden="true" className="opacity-40">&bull;</span>
             <span>{course.level}</span>
           </div>
 
-          <p className="text-[#493449]/75 leading-relaxed text-sm sm:text-[15px] flex-grow">
+          <p className="text-[#2E193B]/75 leading-relaxed text-sm sm:text-[15px] flex-grow">
             {course.desc}
           </p>
 
-          <div className="pt-3 border-t border-[#B7A1CC]/25 flex items-center justify-between gap-3">
-            <span className="text-base font-bold text-[#9B1843]">
+          <div className="pt-3 border-t border-[#C9A0DC]/25 flex items-center justify-between gap-3">
+            <span className="text-base font-bold text-[#853DA6]">
               {course.price}
             </span>
           </div>
@@ -65,7 +65,7 @@ export const Courses = () => {
   );
 
   return (
-    <div className="bg-[#FFFBF7] min-h-screen page-shell">
+    <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
         <title>Rivya School of Arts – Art Courses in Tiruppur | Drawing, Painting, Portrait &amp; More</title>
         <meta
@@ -82,16 +82,16 @@ export const Courses = () => {
       <section className="container section-space">
         <div className="text-center mb-12 md:mb-14 max-w-2xl mx-auto">
           <p className="eyebrow mb-3">Curriculum</p>
-          <h1 className="heading-page mb-4 text-[#9B1843]">Our Courses</h1>
-          <p className="text-sm sm:text-base md:text-lg text-[#493449]/80 leading-relaxed">
+          <h1 className="heading-page mb-4 text-[#853DA6]">Our Courses</h1>
+          <p className="text-sm sm:text-base md:text-lg text-[#2E193B]/80 leading-relaxed">
             Offline studio &amp; live online modes available. Certificates provided upon successful completion.
           </p>
         </div>
 
         {/* Featured Certificate Programs */}
-        <div className="mb-14 bg-[#F2EDF7] rounded-[2rem] p-6 sm:p-8 lg:p-10 border border-[#B7A1CC]/35">
+        <div className="mb-14 bg-[#F3EBF7] rounded-[2rem] p-6 sm:p-8 lg:p-10 border border-[#C9A0DC]/35">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-            <h2 className="text-xl sm:text-2xl font-serif text-[#493449]">
+            <h2 className="text-xl sm:text-2xl font-serif text-[#2E193B]">
               Structured Certificate Courses
             </h2>
           </div>
@@ -103,7 +103,7 @@ export const Courses = () => {
         {/* Specialized & Hobby Art Courses */}
         <div>
           <div className="mb-6">
-            <h2 className="text-xl sm:text-2xl font-serif text-[#493449]">
+            <h2 className="text-xl sm:text-2xl font-serif text-[#2E193B]">
               Specialized &amp; Skill Programs
             </h2>
           </div>

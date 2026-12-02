@@ -38,13 +38,13 @@ export const Navbar = () => {
       <header
         className={`fixed inset-x-0 top-0 z-[1000] h-20 flex items-center transition-all duration-200 ${
           isScrolled
-            ? 'bg-[#FFFBF7]/95 backdrop-blur-md shadow-[0_8px_24px_-12px_rgba(73,52,73,0.14)] border-b border-[#B7A1CC]/35'
-            : 'bg-[#FFFBF7]/90 backdrop-blur-sm border-b border-[#B7A1CC]/25'
+            ? 'bg-[#FAF7FC]/95 backdrop-blur-md shadow-[0_8px_24px_-12px_rgba(70,32,94,0.14)] border-b border-[#C9A0DC]/35'
+            : 'bg-[#FAF7FC]/90 backdrop-blur-sm border-b border-[#C9A0DC]/25'
         }`}
       >
         <nav aria-label="Primary Navigation" className="container flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-3 min-w-0 group">
-            <picture className="w-11 h-11 rounded-full overflow-hidden shrink-0 border border-[#C49A55]/40 bg-white">
+            <picture className="w-11 h-11 rounded-full overflow-hidden shrink-0 border border-[#C9A0DC]/40 bg-white">
               <source srcSet="/optimized/logo-128.webp" type="image/webp" />
               <img
                 src="/optimized/logo-128.png"
@@ -57,10 +57,10 @@ export const Navbar = () => {
               />
             </picture>
             <div className="flex flex-col leading-tight min-w-0">
-              <span className="text-sm sm:text-base font-serif font-bold text-[#9B1843] tracking-tight truncate">
+              <span className="text-sm sm:text-base font-serif font-bold text-[#853DA6] tracking-tight truncate">
                 Rivya School of Arts
               </span>
-              <span className="text-[10px] font-medium tracking-[0.14em] uppercase text-[#493449]/70 truncate">
+              <span className="text-[10px] font-medium tracking-[0.14em] uppercase text-[#2E193B]/70 truncate">
                 Fine Arts Institute
               </span>
             </div>
@@ -75,13 +75,13 @@ export const Navbar = () => {
                   to={link.path}
                   className={`relative py-1.5 text-sm font-medium tracking-wide transition-colors duration-200 ${
                     isActive
-                      ? 'text-[#9B1843] font-semibold'
-                      : 'text-[#493449]/80 hover:text-[#9B1843]'
+                      ? 'text-[#853DA6] font-semibold'
+                      : 'text-[#2E193B]/80 hover:text-[#853DA6]'
                   }`}
                 >
                   {link.name}
                   <span
-                    className={`absolute bottom-0 left-0 right-0 h-[1.5px] bg-[#C49A55] transition-transform duration-200 origin-left ${
+                    className={`absolute bottom-0 left-0 right-0 h-[1.5px] bg-[#C9A0DC] transition-transform duration-200 origin-left ${
                       isActive ? 'scale-x-100' : 'scale-x-0'
                     }`}
                   />
@@ -99,7 +99,7 @@ export const Navbar = () => {
             aria-expanded={isMenuOpen}
             aria-controls="mobile-nav-drawer"
             onClick={() => setIsMenuOpen((prev) => !prev)}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl shrink-0 bg-[#F2EDF7] text-[#9B1843] border border-[#B7A1CC]/40 hover:bg-[#9B1843] hover:text-white transition-colors duration-200"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl shrink-0 bg-[#F3EBF7] text-[#853DA6] border border-[#C9A0DC]/40 hover:bg-[#853DA6] hover:text-white transition-colors duration-200"
           >
             {isMenuOpen ? <X size={21} /> : <Menu size={21} />}
           </button>
@@ -112,11 +112,11 @@ export const Navbar = () => {
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation"
-          className="fixed inset-0 z-[1100] bg-[#FFFBF7] lg:hidden flex flex-col justify-between px-6 py-7 overflow-y-auto animate-modal-in"
+          className="fixed inset-0 z-[1100] bg-[#FAF7FC] lg:hidden flex flex-col justify-between px-6 py-7 overflow-y-auto animate-modal-in"
         >
-          <div className="flex items-center justify-between gap-4 pb-5 border-b border-[#B7A1CC]/30">
+          <div className="flex items-center justify-between gap-4 pb-5 border-b border-[#C9A0DC]/30">
             <Link to="/" onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3 min-w-0">
-              <picture className="w-11 h-11 rounded-full overflow-hidden shrink-0 border border-[#C49A55]/40 bg-white">
+              <picture className="w-11 h-11 rounded-full overflow-hidden shrink-0 border border-[#C9A0DC]/40 bg-white">
                 <source srcSet="/optimized/logo-128.webp" type="image/webp" />
                 <img
                   src="/optimized/logo-128.png"
@@ -127,10 +127,10 @@ export const Navbar = () => {
                 />
               </picture>
               <div className="flex flex-col leading-tight min-w-0">
-                <span className="text-sm font-serif font-bold text-[#9B1843] truncate">
+                <span className="text-sm font-serif font-bold text-[#853DA6] truncate">
                   Rivya School of Arts
                 </span>
-                <span className="text-[10px] uppercase tracking-[0.14em] text-[#493449]/70 font-medium truncate">
+                <span className="text-[10px] uppercase tracking-[0.14em] text-[#2E193B]/70 font-medium truncate">
                   Fine Arts Institute
                 </span>
               </div>
@@ -139,7 +139,7 @@ export const Navbar = () => {
               type="button"
               aria-label="Close Navigation Menu"
               onClick={() => setIsMenuOpen(false)}
-              className="w-11 h-11 rounded-xl bg-[#F2EDF7] text-[#493449] hover:bg-[#9B1843] hover:text-white flex items-center justify-center shrink-0 transition-colors"
+              className="w-11 h-11 rounded-xl bg-[#F3EBF7] text-[#2E193B] hover:bg-[#853DA6] hover:text-white flex items-center justify-center shrink-0 transition-colors"
             >
               <X size={21} />
             </button>
@@ -151,8 +151,8 @@ export const Navbar = () => {
               onClick={() => setIsMenuOpen(false)}
               className={`w-full max-w-xs text-center py-3 px-4 rounded-2xl font-serif text-2xl transition-colors ${
                 location.pathname === '/'
-                  ? 'text-[#9B1843] bg-[#F2EDF7]'
-                  : 'text-[#493449] hover:text-[#9B1843] hover:bg-[#F2EDF7]/60'
+                  ? 'text-[#853DA6] bg-[#F3EBF7]'
+                  : 'text-[#2E193B] hover:text-[#853DA6] hover:bg-[#F3EBF7]/60'
               }`}
             >
               Home
@@ -166,8 +166,8 @@ export const Navbar = () => {
                   onClick={() => setIsMenuOpen(false)}
                   className={`w-full max-w-xs text-center py-3 px-4 rounded-2xl font-serif text-2xl transition-colors ${
                     isActive
-                      ? 'text-[#9B1843] bg-[#F2EDF7]'
-                      : 'text-[#493449] hover:text-[#9B1843] hover:bg-[#F2EDF7]/60'
+                      ? 'text-[#853DA6] bg-[#F3EBF7]'
+                      : 'text-[#2E193B] hover:text-[#853DA6] hover:bg-[#F3EBF7]/60'
                   }`}
                 >
                   {link.name}
@@ -176,7 +176,7 @@ export const Navbar = () => {
             })}
           </nav>
 
-          <div className="pt-5 border-t border-[#B7A1CC]/30 flex flex-col items-center">
+          <div className="pt-5 border-t border-[#C9A0DC]/30 flex flex-col items-center">
             <Link
               to="/join"
               onClick={() => setIsMenuOpen(false)}

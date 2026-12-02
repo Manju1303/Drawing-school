@@ -16,7 +16,7 @@ export const Gallery = () => {
       : GALLERY_IMAGES.filter((img) => img.cat === activeFilter);
 
   return (
-    <div className="bg-[#FFFBF7] min-h-screen page-shell">
+    <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
         <title>Rivya School of Arts – Art Gallery | Student Works &amp; Portraits, Tiruppur</title>
         <meta
@@ -33,8 +33,8 @@ export const Gallery = () => {
       <section className="container section-space">
         <div className="text-center mb-10 max-w-2xl mx-auto">
           <p className="eyebrow mb-3">Visual Portfolio</p>
-          <h1 className="heading-page mb-4 text-[#9B1843]">Our Gallery</h1>
-          <p className="text-sm sm:text-base md:text-lg text-[#493449]/80">
+          <h1 className="heading-page mb-4 text-[#853DA6]">Our Gallery</h1>
+          <p className="text-sm sm:text-base md:text-lg text-[#2E193B]/80">
             Explore our collection of commissioned works, studio sessions, and fine art creations.
           </p>
         </div>
@@ -54,8 +54,8 @@ export const Gallery = () => {
                 onClick={() => setActiveFilter(cat)}
                 className={`px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-all duration-200 ${
                   isActive
-                    ? 'bg-[#9B1843] text-white shadow-sm'
-                    : 'bg-[#F2EDF7] text-[#493449] hover:bg-[#B7A1CC]/30'
+                    ? 'bg-[#853DA6] text-white shadow-sm'
+                    : 'bg-[#F3EBF7] text-[#2E193B] hover:bg-[#C9A0DC]/30'
                 }`}
               >
                 {cat}
@@ -72,7 +72,7 @@ export const Gallery = () => {
                 onClick={() => setSelectedImage(img)}
                 className="w-full h-full text-left editorial-card overflow-hidden flex flex-col group"
               >
-                <div className="relative aspect-[4/3] w-full bg-[#362436] p-5 flex items-center justify-center overflow-hidden">
+                <div className="relative aspect-[4/3] w-full bg-[#331547] p-5 flex items-center justify-center overflow-hidden">
                   <img
                     src={getAsset(img.src)}
                     alt={img.title}
@@ -88,10 +88,10 @@ export const Gallery = () => {
                 </div>
                 <div className="p-5 flex items-center justify-between gap-3 w-full">
                   <div className="min-w-0">
-                    <span className="inline-block text-[10px] font-bold uppercase tracking-[0.16em] text-[#C49A55] mb-1">
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-[0.16em] text-[#853DA6] mb-1">
                       {img.cat}
                     </span>
-                    <h2 className="text-base sm:text-lg font-serif text-[#493449] truncate">
+                    <h2 className="text-base sm:text-lg font-serif text-[#2E193B] truncate">
                       {img.title}
                     </h2>
                   </div>

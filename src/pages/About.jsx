@@ -5,7 +5,7 @@ import { getAsset } from '../utils/assets';
 import { SectionReveal } from '../components/MotionPrimitives';
 
 export const About = () => (
-  <div className="bg-[#FFFBF7] min-h-screen page-shell">
+  <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
       <title>Rivya School of Arts – About Us | Fine Arts Institute, Tiruppur</title>
       <meta
@@ -24,7 +24,7 @@ export const About = () => (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <div className="lg:col-span-5">
             <div className="relative max-w-md mx-auto">
-              <div className="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-[var(--shadow-hover)] border-4 border-white bg-[#F2EDF7]">
+              <div className="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-[var(--shadow-hover)] border-4 border-white bg-[#F3EBF7]">
                 <img
                   src={getAsset('founder.jpg')}
                   alt="Thrinethraa D S, Founder of Rivya School of Arts"
@@ -40,32 +40,32 @@ export const About = () => (
 
           <div className="lg:col-span-7">
             <p className="eyebrow mb-3">Our Heritage</p>
-            <h1 className="heading-page mb-6 text-[#9B1843]">
+            <h1 className="heading-page mb-6 text-[#853DA6]">
               Drawing Classes in <br />
-              <span className="italic font-normal text-[#493449]">Tiruppur — RSA</span>
+              <span className="italic font-normal text-[#2E193B]">Tiruppur — RSA</span>
             </h1>
 
-            <p className="text-base sm:text-lg text-[#493449]/85 mb-5 leading-relaxed max-w-2xl">
+            <p className="text-base sm:text-lg text-[#2E193B]/85 mb-5 leading-relaxed max-w-2xl">
               RIVYA SCHOOL OF ARTS is a fine arts institute dedicated to providing professional drawing and painting training. Founded by our lead artist at Oeuvre World, we specialize in teaching students how to transform their imagination into expressive artworks.
             </p>
-            <p className="text-base sm:text-lg text-[#493449]/85 mb-8 leading-relaxed max-w-2xl">
+            <p className="text-base sm:text-lg text-[#2E193B]/85 mb-8 leading-relaxed max-w-2xl">
               Located in Perumanallur, Tiruppur, we offer both studio and live online classes for all age groups, from kids to adults. Our curriculum spans foundational sketching, portraiture, oil painting, Mandala, and Pot Painting.
             </p>
 
-            <div className="grid grid-cols-2 gap-6 border-t border-[#B7A1CC]/35 pt-7">
+            <div className="grid grid-cols-2 gap-6 border-t border-[#C9A0DC]/35 pt-7">
               <div>
-                <h2 className="text-xl sm:text-2xl font-bold mb-1 text-[#9B1843] font-serif">
+                <h2 className="text-xl sm:text-2xl font-bold mb-1 text-[#853DA6] font-serif">
                   Studio &amp; Online
                 </h2>
-                <p className="text-xs text-[#493449]/75 font-semibold uppercase tracking-wider">
+                <p className="text-xs text-[#2E193B]/75 font-semibold uppercase tracking-wider">
                   Flexible Learning Modes
                 </p>
               </div>
               <div>
-                <h2 className="text-xl sm:text-2xl font-bold mb-1 text-[#9B1843] font-serif">
+                <h2 className="text-xl sm:text-2xl font-bold mb-1 text-[#853DA6] font-serif">
                   6 PM – 9 PM
                 </h2>
-                <p className="text-xs text-[#493449]/75 font-semibold uppercase tracking-wider">
+                <p className="text-xs text-[#2E193B]/75 font-semibold uppercase tracking-wider">
                   Mon – Sat · Sunday Open
                 </p>
               </div>

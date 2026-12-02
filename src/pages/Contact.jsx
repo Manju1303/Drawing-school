@@ -38,7 +38,7 @@ const CONTACT_CARDS = [
 ];
 
 export const Contact = () => (
-  <div className="bg-[#FFFBF7] min-h-screen page-shell">
+  <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
       <title>Rivya School of Arts – Contact Us | Drawing Classes in Perumanallur, Tiruppur</title>
       <meta
@@ -55,10 +55,10 @@ export const Contact = () => (
     <section className="container section-space">
       <div className="text-center mb-12 max-w-2xl mx-auto">
         <p className="eyebrow mb-3">Get In Touch</p>
-        <h1 className="heading-page mb-4 text-[#9B1843]">
-          Let's Talk <span className="italic font-normal text-[#493449]">Art</span>
+        <h1 className="heading-page mb-4 text-[#853DA6]">
+          Let's Talk <span className="italic font-normal text-[#2E193B]">Art</span>
         </h1>
-        <p className="text-sm sm:text-base text-[#493449]/80 leading-relaxed">
+        <p className="text-sm sm:text-base text-[#2E193B]/80 leading-relaxed">
           Have questions about courses or commissions? We're just a message away.
         </p>
       </div>
@@ -67,11 +67,11 @@ export const Contact = () => (
         {CONTACT_CARDS.map((card, i) => (
           <SectionReveal key={card.title} delay={i * 0.05} className="h-full">
             <div className="editorial-card text-center p-6 sm:p-7 flex flex-col h-full">
-              <div className="w-14 h-14 rounded-full bg-[#F2EDF7] mx-auto flex items-center justify-center mb-5 text-[#9B1843] border border-[#B7A1CC]/40 shrink-0">
+              <div className="w-14 h-14 rounded-full bg-[#F3EBF7] mx-auto flex items-center justify-center mb-5 text-[#853DA6] border border-[#C9A0DC]/40 shrink-0">
                 {card.icon}
               </div>
-              <h2 className="text-xl mb-2.5 font-serif text-[#493449]">{card.title}</h2>
-              <p className="text-[#493449]/75 mb-6 text-sm leading-relaxed flex-grow">
+              <h2 className="text-xl mb-2.5 font-serif text-[#2E193B]">{card.title}</h2>
+              <p className="text-[#2E193B]/75 mb-6 text-sm leading-relaxed flex-grow">
                 {card.desc}
               </p>
               <a
@@ -87,7 +87,7 @@ export const Contact = () => (
         ))}
       </div>
 
-      <div className="mt-12 sm:mt-16 h-[320px] sm:h-[420px] lg:h-[460px] rounded-3xl overflow-hidden border-4 border-white shadow-[var(--shadow-card)] bg-[#F2EDF7]">
+      <div className="mt-12 sm:mt-16 h-[320px] sm:h-[420px] lg:h-[460px] rounded-3xl overflow-hidden border-4 border-white shadow-[var(--shadow-card)] bg-[#F3EBF7]">
         <iframe
           title="Rivya School of Arts Location on Google Maps"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.738488458704!2d77.35672057504823!3d11.206974388969199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba9059712892205%3A0x4c23f6fb17d1d67a!2sRIVYA%20SCHOOL%20OF%20ARTS!5e0!3m2!1sen!2sin!4v1712398000000!5m2!1sen!2sin"

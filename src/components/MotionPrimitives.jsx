@@ -29,7 +29,7 @@ export const ScrollProgress = () => {
     <div
       ref={barRef}
       aria-hidden="true"
-      className="fixed top-0 left-0 right-0 h-[2.5px] bg-[#9B1843] origin-left z-[1001] pointer-events-none"
+      className="fixed top-0 left-0 right-0 h-[2.5px] bg-[#853DA6] origin-left z-[1001] pointer-events-none"
       style={{ transform: 'scaleX(0)' }}
     />
   );

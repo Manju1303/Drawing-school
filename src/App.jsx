@@ -24,8 +24,8 @@ function ScrollToTop() {
 }
 
 const PageLoader = () => (
-  <div className="min-h-[60vh] bg-[#FFFBF7] flex items-center justify-center pt-24">
-    <div className="w-8 h-8 rounded-full border-2 border-[#B7A1CC] border-t-[#9B1843] animate-spin" />
+  <div className="min-h-[60vh] bg-[#FAF7FC] flex items-center justify-center pt-24">
+    <div className="w-8 h-8 rounded-full border-2 border-[#C9A0DC] border-t-[#853DA6] animate-spin" />
   </div>
 );
 

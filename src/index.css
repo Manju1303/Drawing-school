@@ -1,29 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  /* Official Rivya School of Arts Brand Palette */
-  --burgundy: #9B1843;
-  --burgundy-dark: #7A1134;
-  --lavender-dusty: #B7A1CC;
-  --lavender-soft: #F2EDF7;
-  --gold: #C49A55;
-  --ivory: #FFFBF7;
-  --plum: #493449;
-  --plum-deep: #362436;
+  /* Light Lavender Monochromatic Brand Palette */
+  --lavender-deep: #853DA6;
+  --lavender-deep-hover: #6D2E8A;
+  --lavender-mid: #9F55C1;
+  --lavender-orchid: #B47BCE;
+  --lavender-main: #C9A0DC;
+  --lavender-pastel: #DEC5EA;
+  --lavender-soft: #F3EBF7;
+  --lavender-canvas: #FAF7FC;
+  --lavender-dark: #46205E;
+  --lavender-dark-deep: #331547;
 
   /* Semantic UI Tokens */
-  --bg-main: var(--ivory);
+  --bg-main: var(--lavender-canvas);
   --bg-alt: var(--lavender-soft);
   --bg-card: #FFFFFF;
-  --text-heading: var(--burgundy);
-  --text-body: var(--plum);
-  --text-muted: rgba(73, 52, 73, 0.72);
-  --border-subtle: rgba(183, 161, 204, 0.38);
-  --border-gold: rgba(196, 154, 85, 0.45);
+  --text-heading: var(--lavender-deep);
+  --text-body: #2E193B;
+  --text-muted: rgba(46, 25, 59, 0.76);
+  --border-subtle: rgba(201, 160, 220, 0.5);
+  --border-strong: rgba(133, 61, 166, 0.35);
 
   /* Elevation */
-  --shadow-card: 0 10px 30px -14px rgba(73, 52, 73, 0.12), 0 2px 10px -4px rgba(155, 24, 67, 0.05);
-  --shadow-hover: 0 20px 40px -16px rgba(73, 52, 73, 0.2), 0 6px 16px -6px rgba(155, 24, 67, 0.1);
+  --shadow-card: 0 10px 30px -14px rgba(70, 32, 94, 0.14), 0 2px 10px -4px rgba(133, 61, 166, 0.08);
+  --shadow-hover: 0 20px 42px -16px rgba(70, 32, 94, 0.22), 0 6px 16px -6px rgba(133, 61, 166, 0.14);
 
   /* Typography */
   --font-main: 'DM Sans', system-ui, -apple-system, sans-serif;
@@ -42,8 +44,8 @@
 
   body {
     font-family: var(--font-main);
-    background-color: var(--ivory);
-    color: var(--plum);
+    background-color: var(--bg-main);
+    color: var(--text-body);
     overflow-x: clip;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
@@ -77,7 +79,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--burgundy);
+    outline: 2px solid var(--lavender-deep);
     outline-offset: 3px;
   }
 }
@@ -154,13 +156,13 @@
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--lavender-deep);
   }
 
-  .gold-rule {
+  .lavender-rule {
     width: 3rem;
-    height: 1.5px;
-    background-color: var(--gold);
+    height: 2px;
+    background-color: var(--lavender-main);
     display: inline-block;
   }
 
@@ -175,7 +177,7 @@
   .editorial-card:hover {
     transform: translateY(-3px);
     box-shadow: var(--shadow-hover);
-    border-color: var(--lavender-dusty);
+    border-color: var(--lavender-main);
   }
 
   /* Standardized Interactive Buttons */
@@ -187,7 +189,7 @@
     min-height: 46px;
     padding: 0.75rem 1.75rem;
     border-radius: 9999px;
-    background-color: var(--burgundy);
+    background-color: var(--lavender-deep);
     color: #ffffff;
     font-family: var(--font-main);
     font-size: 0.75rem;
@@ -196,14 +198,14 @@
     text-transform: uppercase;
     text-align: center;
     white-space: nowrap;
-    box-shadow: 0 10px 22px -8px rgba(155, 24, 67, 0.4);
+    box-shadow: 0 10px 22px -8px rgba(133, 61, 166, 0.42);
     transition: transform 200ms var(--ease-editorial), background-color 200ms ease, box-shadow 200ms ease;
   }
 
   .btn-primary:hover {
-    background-color: var(--burgundy-dark);
+    background-color: var(--lavender-deep-hover);
     transform: translateY(-2px);
-    box-shadow: 0 14px 28px -10px rgba(155, 24, 67, 0.5);
+    box-shadow: 0 14px 28px -10px rgba(133, 61, 166, 0.52);
     color: #ffffff;
   }
 
@@ -219,8 +221,8 @@
     min-height: 46px;
     padding: 0.75rem 1.75rem;
     border-radius: 9999px;
-    border: 1.5px solid var(--burgundy);
-    color: var(--burgundy);
+    border: 1.5px solid var(--lavender-deep);
+    color: var(--lavender-deep);
     background-color: transparent;
     font-family: var(--font-main);
     font-size: 0.75rem;
@@ -233,7 +235,7 @@
   }
 
   .btn-secondary:hover {
-    background-color: var(--burgundy);
+    background-color: var(--lavender-deep);
     color: #ffffff;
     transform: translateY(-2px);
   }
@@ -294,16 +296,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--ivory);
+  background: var(--lavender-soft);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--lavender-dusty);
+  background: var(--lavender-main);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--burgundy);
+  background: var(--lavender-deep);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,8 +4,8 @@
   "description": "Fine arts institute in Perumanallur, Tiruppur offering drawing, oil painting, and portrait courses.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#d81b60",
+  "background_color": "#FAF7FC",
+  "theme_color": "#853DA6",
   "icons": [
     {
       "src": "/favicon-192x192.png",

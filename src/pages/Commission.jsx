@@ -44,7 +44,7 @@ export const Commission = () => {
   };
 
   return (
-    <div className="bg-[#FFFBF7] min-h-screen page-shell">
+    <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
         <title>Rivya School of Arts – Order Custom Painting | Portrait Commission</title>
         <meta
@@ -63,14 +63,14 @@ export const Commission = () => {
           <div className="lg:col-span-5 min-w-0">
             <SectionReveal>
               <p className="eyebrow mb-3">Custom Orders</p>
-              <h1 className="heading-page mb-5 text-[#9B1843]">
-                Bring Your <span className="italic font-normal text-[#493449]">Vision</span> To Life.
+              <h1 className="heading-page mb-5 text-[#853DA6]">
+                Bring Your <span className="italic font-normal text-[#2E193B]">Vision</span> To Life.
               </h1>
-              <p className="text-base sm:text-lg text-[#493449]/80 mb-8 leading-relaxed">
+              <p className="text-base sm:text-lg text-[#2E193B]/80 mb-8 leading-relaxed">
                 Looking for a personalized gift or a bespoke wall painting? We accept commissions for handcrafted custom artworks tailored to your preferences.
               </p>
 
-              <div className="bg-[#F2EDF7] rounded-3xl p-5 border border-[#B7A1CC]/40 mb-6 flex flex-col sm:flex-row items-center gap-5">
+              <div className="bg-[#F3EBF7] rounded-3xl p-5 border border-[#C9A0DC]/40 mb-6 flex flex-col sm:flex-row items-center gap-5">
                 <div className="w-40 aspect-[4/5] rounded-2xl overflow-hidden bg-white shrink-0 shadow-sm border border-white">
                   <img
                     src={getAsset('commission_delivery.jpg')}
@@ -83,16 +83,16 @@ export const Commission = () => {
                   />
                 </div>
                 <div className="text-center sm:text-left">
-                  <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#C49A55] mb-1.5">
+                  <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#853DA6] mb-1.5">
                     Delivered Safely
                   </span>
-                  <h2 className="text-lg font-serif text-[#493449] mb-2">
+                  <h2 className="text-lg font-serif text-[#2E193B] mb-2">
                     Handcrafted &amp; Framed
                   </h2>
-                  <p className="text-sm text-[#493449]/75 leading-relaxed mb-3">
+                  <p className="text-sm text-[#2E193B]/75 leading-relaxed mb-3">
                     Carefully packaged and shipped across Tamil Nadu &amp; India with framing options.
                   </p>
-                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9B1843]">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#853DA6]">
                     <CheckCircle2 size={14} /> 100% Hand-Drawn Original Art
                   </div>
                 </div>
@@ -100,14 +100,14 @@ export const Commission = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                 <div className="editorial-card p-6">
-                  <h3 className="font-bold text-lg text-[#493449] mb-1.5 font-serif">Portrait Art</h3>
-                  <p className="text-sm text-[#493449]/75 leading-relaxed">
+                  <h3 className="font-bold text-lg text-[#2E193B] mb-1.5 font-serif">Portrait Art</h3>
+                  <p className="text-sm text-[#2E193B]/75 leading-relaxed">
                     Realistic oil or pencil portraits that capture more than just a likeness.
                   </p>
                 </div>
                 <div className="editorial-card p-6">
-                  <h3 className="font-bold text-lg text-[#493449] mb-1.5 font-serif">Wall Murals</h3>
-                  <p className="text-sm text-[#493449]/75 leading-relaxed">
+                  <h3 className="font-bold text-lg text-[#2E193B] mb-1.5 font-serif">Wall Murals</h3>
+                  <p className="text-sm text-[#2E193B]/75 leading-relaxed">
                     Transform your living spaces with bespoke, hand-painted wall murals.
                   </p>
                 </div>
@@ -117,27 +117,27 @@ export const Commission = () => {
                 href="https://wa.me/919566951629?text=Hi%21%20I%20want%20to%20order%20a%20custom%20painting%20from%20Rivya%20School%20of%20Arts."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 bg-[#493449] hover:bg-[#362436] text-[#FFFBF7] px-6 py-4 rounded-2xl font-semibold text-sm transition-all duration-200 shadow-md border border-[#C49A55]/40 group"
+                className="flex items-center gap-4 bg-[#2E193B] hover:bg-[#331547] text-[#FAF7FC] px-6 py-4 rounded-2xl font-semibold text-sm transition-all duration-200 shadow-md border border-[#C9A0DC]/40 group"
               >
                 <div className="min-w-0">
-                  <div className="text-[10px] tracking-widest uppercase text-[#C49A55]">Prefer WhatsApp?</div>
+                  <div className="text-[10px] tracking-widest uppercase text-[#C9A0DC]">Prefer WhatsApp?</div>
                   <div className="truncate">Order Directly via WhatsApp</div>
                 </div>
-                <ArrowRight size={18} className="ml-auto shrink-0 text-[#C49A55] transition-transform duration-200 group-hover:translate-x-1" />
+                <ArrowRight size={18} className="ml-auto shrink-0 text-[#C9A0DC] transition-transform duration-200 group-hover:translate-x-1" />
               </a>
             </SectionReveal>
           </div>
 
           <div className="lg:col-span-7 min-w-0">
-            <div className="bg-white p-6 sm:p-8 lg:p-10 rounded-3xl border border-[#B7A1CC]/40 shadow-[var(--shadow-card)] w-full">
+            <div className="bg-white p-6 sm:p-8 lg:p-10 rounded-3xl border border-[#C9A0DC]/40 shadow-[var(--shadow-card)] w-full">
               {commSubmitted ? (
                 <div className="text-center py-8 sm:py-10">
-                  <h2 className="text-2xl sm:text-3xl font-serif text-[#9B1843] mb-3">Order Received!</h2>
-                  <p className="text-[#493449]/80 text-sm sm:text-base mb-6 max-w-md mx-auto">
+                  <h2 className="text-2xl sm:text-3xl font-serif text-[#853DA6] mb-3">Order Received!</h2>
+                  <p className="text-[#2E193B]/80 text-sm sm:text-base mb-6 max-w-md mx-auto">
                     Thank you! We'll call you within 24 hours to discuss your artwork.
                   </p>
-                  <div className="bg-[#F2EDF7] rounded-2xl p-5 text-sm text-[#493449] text-left mb-6 border border-[#B7A1CC]/40 max-w-md mx-auto">
-                    <p className="font-bold text-[#9B1843] mb-2">What happens next?</p>
+                  <div className="bg-[#F3EBF7] rounded-2xl p-5 text-sm text-[#2E193B] text-left mb-6 border border-[#C9A0DC]/40 max-w-md mx-auto">
+                    <p className="font-bold text-[#853DA6] mb-2">What happens next?</p>
                     <ol className="list-decimal list-inside space-y-1.5">
                       <li>We call you to confirm the artwork details</li>
                       <li>You pay a 50% advance to start</li>
@@ -154,11 +154,11 @@ export const Commission = () => {
                 </div>
               ) : (
                 <>
-                  <div className="border-b border-[#B7A1CC]/30 pb-4 mb-6">
-                    <h2 className="text-xl sm:text-2xl font-bold text-[#493449] font-serif">
+                  <div className="border-b border-[#C9A0DC]/30 pb-4 mb-6">
+                    <h2 className="text-xl sm:text-2xl font-bold text-[#2E193B] font-serif">
                       Custom Order Request
                     </h2>
-                    <p className="text-xs sm:text-sm text-[#493449]/70 mt-1">
+                    <p className="text-xs sm:text-sm text-[#2E193B]/70 mt-1">
                       Select your artwork type and specify your custom requirements.
                     </p>
                   </div>
@@ -233,8 +233,8 @@ export const Commission = () => {
 
                     {/* Select Service Type */}
                     <div className="flex flex-col w-full">
-                      <span className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2">
-                        <Palette size={14} className="text-[#9B1843]" /> Select Service Type *
+                      <span className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2">
+                        <Palette size={14} className="text-[#853DA6]" /> Select Service Type *
                       </span>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full">
                         <button
@@ -243,12 +243,12 @@ export const Commission = () => {
                           onClick={() => setOrderType('commission')}
                           className={`flex flex-col items-center justify-center text-center px-4 py-3.5 rounded-xl border transition-all ${
                             orderType === 'commission'
-                              ? 'border-[#9B1843] bg-[#F2EDF7] shadow-sm'
-                              : 'border-[#B7A1CC]/40 bg-[#FFFBF7] hover:border-[#9B1843]/50'
+                              ? 'border-[#853DA6] bg-[#F3EBF7] shadow-sm'
+                              : 'border-[#C9A0DC]/40 bg-[#FAF7FC] hover:border-[#853DA6]/50'
                           }`}
                         >
-                          <span className="font-bold text-[#493449] text-sm">Commission Custom Painting</span>
-                          <span className="text-[10px] font-bold uppercase text-[#9B1843] mt-0.5">
+                          <span className="font-bold text-[#2E193B] text-sm">Commission Custom Painting</span>
+                          <span className="text-[10px] font-bold uppercase text-[#853DA6] mt-0.5">
                             From photo reference
                           </span>
                         </button>
@@ -258,12 +258,12 @@ export const Commission = () => {
                           onClick={() => setOrderType('gallery')}
                           className={`flex flex-col items-center justify-center text-center px-4 py-3.5 rounded-xl border transition-all ${
                             orderType === 'gallery'
-                              ? 'border-[#9B1843] bg-[#F2EDF7] shadow-sm'
-                              : 'border-[#B7A1CC]/40 bg-[#FFFBF7] hover:border-[#9B1843]/50'
+                              ? 'border-[#853DA6] bg-[#F3EBF7] shadow-sm'
+                              : 'border-[#C9A0DC]/40 bg-[#FAF7FC] hover:border-[#853DA6]/50'
                           }`}
                         >
-                          <span className="font-bold text-[#493449] text-sm">Order Gallery Artwork</span>
-                          <span className="text-[10px] font-bold uppercase text-[#9B1843] mt-0.5">
+                          <span className="font-bold text-[#2E193B] text-sm">Order Gallery Artwork</span>
+                          <span className="text-[10px] font-bold uppercase text-[#853DA6] mt-0.5">
                             Existing gallery paintings
                           </span>
                         </button>
@@ -274,15 +274,15 @@ export const Commission = () => {
                       <div className="flex flex-col w-full">
                         <label
                           htmlFor="artwork_type"
-                          className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                          className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                         >
-                          <Sparkles size={14} className="text-[#9B1843]" /> Artwork Category *
+                          <Sparkles size={14} className="text-[#853DA6]" /> Artwork Category *
                         </label>
                         <div className="relative w-full">
                           <select
                             name="artwork_type"
                             id="artwork_type"
-                            className="w-full bg-[#FFFBF7] border border-[#B7A1CC]/50 focus:border-[#9B1843] focus:bg-white text-[#493449] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none appearance-none cursor-pointer pr-10 font-medium"
+                            className="w-full bg-[#FAF7FC] border border-[#C9A0DC]/50 focus:border-[#853DA6] focus:bg-white text-[#2E193B] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none appearance-none cursor-pointer pr-10 font-medium"
                           >
                             <option>Fine Art Portrait (Oil/Acrylic)</option>
                             <option>Sketch Portrait (Pencil/Charcoal)</option>
@@ -293,7 +293,7 @@ export const Commission = () => {
                           </select>
                           <ChevronDown
                             size={18}
-                            className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-[#493449]/60"
+                            className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-[#2E193B]/60"
                           />
                         </div>
                       </div>
@@ -301,9 +301,9 @@ export const Commission = () => {
                       <div className="flex flex-col w-full">
                         <label
                           htmlFor="gallery_artwork_type"
-                          className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                          className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                         >
-                          <Sparkles size={14} className="text-[#9B1843]" /> Select Gallery Artwork *
+                          <Sparkles size={14} className="text-[#853DA6]" /> Select Gallery Artwork *
                         </label>
                         <div className="relative w-full">
                           <select
@@ -312,7 +312,7 @@ export const Commission = () => {
                             name="artwork_type"
                             value={selectedGalleryArt}
                             onChange={(e) => setSelectedGalleryArt(e.target.value)}
-                            className="w-full bg-[#FFFBF7] border border-[#B7A1CC]/50 focus:border-[#9B1843] focus:bg-white text-[#493449] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none appearance-none cursor-pointer pr-10 font-medium"
+                            className="w-full bg-[#FAF7FC] border border-[#C9A0DC]/50 focus:border-[#853DA6] focus:bg-white text-[#2E193B] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none appearance-none cursor-pointer pr-10 font-medium"
                           >
                             <option value="">Choose a gallery masterpiece...</option>
                             <option value="Hyper-Realistic Pencil Portrait">
@@ -327,7 +327,7 @@ export const Commission = () => {
                           </select>
                           <ChevronDown
                             size={18}
-                            className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-[#493449]/60"
+                            className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-[#2E193B]/60"
                           />
                         </div>
                       </div>
@@ -337,16 +337,16 @@ export const Commission = () => {
                     <div className="flex flex-col w-full">
                       <label
                         htmlFor="comm_name"
-                        className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                        className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                       >
-                        <User size={14} className="text-[#9B1843]" /> Your Name *
+                        <User size={14} className="text-[#853DA6]" /> Your Name *
                       </label>
                       <input
                         id="comm_name"
                         name="from_name"
                         required
                         type="text"
-                        className="w-full min-w-0 bg-[#FFFBF7] border border-[#B7A1CC]/50 focus:border-[#9B1843] focus:bg-white text-[#493449] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none font-medium placeholder:text-[#493449]/45"
+                        className="w-full min-w-0 bg-[#FAF7FC] border border-[#C9A0DC]/50 focus:border-[#853DA6] focus:bg-white text-[#2E193B] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none font-medium placeholder:text-[#2E193B]/45"
                         placeholder="Enter your full name"
                       />
                     </div>
@@ -356,12 +356,12 @@ export const Commission = () => {
                       <div className="flex flex-col w-full min-w-0">
                         <label
                           htmlFor="comm_phone"
-                          className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                          className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                         >
-                          <Phone size={14} className="text-[#9B1843]" /> Phone Number *
+                          <Phone size={14} className="text-[#853DA6]" /> Phone Number *
                         </label>
-                        <div className="flex w-full min-w-0 bg-[#FFFBF7] border border-[#B7A1CC]/50 rounded-xl overflow-hidden focus-within:border-[#9B1843] focus-within:bg-white transition-colors">
-                          <span className="bg-[#F2EDF7] border-r border-[#B7A1CC]/40 px-3 py-3.5 text-[#493449] text-sm font-bold flex items-center select-none shrink-0">
+                        <div className="flex w-full min-w-0 bg-[#FAF7FC] border border-[#C9A0DC]/50 rounded-xl overflow-hidden focus-within:border-[#853DA6] focus-within:bg-white transition-colors">
+                          <span className="bg-[#F3EBF7] border-r border-[#C9A0DC]/40 px-3 py-3.5 text-[#2E193B] text-sm font-bold flex items-center select-none shrink-0">
                             +91
                           </span>
                           <input
@@ -369,7 +369,7 @@ export const Commission = () => {
                             name="phone"
                             required
                             type="tel"
-                            className="w-full min-w-0 bg-transparent px-3.5 py-3.5 text-[#493449] text-sm outline-none font-medium placeholder:text-[#493449]/45"
+                            className="w-full min-w-0 bg-transparent px-3.5 py-3.5 text-[#2E193B] text-sm outline-none font-medium placeholder:text-[#2E193B]/45"
                             placeholder="XXXXX XXXXX"
                           />
                         </div>
@@ -377,15 +377,15 @@ export const Commission = () => {
                       <div className="flex flex-col w-full min-w-0">
                         <label
                           htmlFor="comm_email"
-                          className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                          className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                         >
-                          <Mail size={14} className="text-[#9B1843]" /> Email Address
+                          <Mail size={14} className="text-[#853DA6]" /> Email Address
                         </label>
                         <input
                           id="comm_email"
                           name="email"
                           type="email"
-                          className="w-full min-w-0 bg-[#FFFBF7] border border-[#B7A1CC]/50 focus:border-[#9B1843] focus:bg-white text-[#493449] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none font-medium placeholder:text-[#493449]/45"
+                          className="w-full min-w-0 bg-[#FAF7FC] border border-[#C9A0DC]/50 focus:border-[#853DA6] focus:bg-white text-[#2E193B] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none font-medium placeholder:text-[#2E193B]/45"
                           placeholder="Your email for confirmation"
                         />
                       </div>
@@ -395,29 +395,29 @@ export const Commission = () => {
                     <div className="flex flex-col w-full">
                       <label
                         htmlFor="comm_message"
-                        className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2"
+                        className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2"
                       >
-                        <MessageSquare size={14} className="text-[#9B1843]" /> Vision &amp; Requirements
+                        <MessageSquare size={14} className="text-[#853DA6]" /> Vision &amp; Requirements
                       </label>
                       <textarea
                         id="comm_message"
                         name="message"
-                        className="w-full min-w-0 bg-[#FFFBF7] border border-[#B7A1CC]/50 focus:border-[#9B1843] focus:bg-white text-[#493449] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none h-28 resize-none font-medium placeholder:text-[#493449]/45"
+                        className="w-full min-w-0 bg-[#FAF7FC] border border-[#C9A0DC]/50 focus:border-[#853DA6] focus:bg-white text-[#2E193B] rounded-xl px-4 py-3.5 text-sm transition-colors outline-none h-28 resize-none font-medium placeholder:text-[#2E193B]/45"
                         placeholder="Describe size (e.g. 12x18 inches), medium (oil/pencil), and timeline..."
                       />
                     </div>
 
                     {orderType === 'commission' ? (
                       <div className="flex flex-col w-full">
-                        <span className="flex items-center gap-2 text-xs font-bold text-[#493449] uppercase tracking-wider mb-2">
-                          <Sparkles size={14} className="text-[#9B1843]" /> Reference Image (Optional)
+                        <span className="flex items-center gap-2 text-xs font-bold text-[#2E193B] uppercase tracking-wider mb-2">
+                          <Sparkles size={14} className="text-[#853DA6]" /> Reference Image (Optional)
                         </span>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-stretch bg-[#F2EDF7]/60 p-4 rounded-2xl border border-[#B7A1CC]/40">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-stretch bg-[#F3EBF7]/60 p-4 rounded-2xl border border-[#C9A0DC]/40">
                           <label
                             className={`flex flex-col items-center justify-center gap-2.5 rounded-xl border-2 border-dashed cursor-pointer transition-colors p-4 w-full min-w-0 ${
                               refPreview
-                                ? 'border-[#9B1843] bg-white'
-                                : 'border-[#B7A1CC] bg-white hover:border-[#9B1843]'
+                                ? 'border-[#853DA6] bg-white'
+                                : 'border-[#C9A0DC] bg-white hover:border-[#853DA6]'
                             }`}
                           >
                             <input
@@ -434,23 +434,23 @@ export const Commission = () => {
                                   alt="Reference preview"
                                   className="w-full max-h-24 object-contain rounded-lg mx-auto"
                                 />
-                                <p className="text-[11px] text-[#9B1843] font-bold mt-2 truncate">
+                                <p className="text-[11px] text-[#853DA6] font-bold mt-2 truncate">
                                   {refImage?.name}
                                 </p>
                               </div>
                             ) : (
                               <>
-                                <div className="w-9 h-9 bg-[#F2EDF7] rounded-lg flex items-center justify-center text-[#9B1843]">
+                                <div className="w-9 h-9 bg-[#F3EBF7] rounded-lg flex items-center justify-center text-[#853DA6]">
                                   <Sparkles size={16} />
                                 </div>
-                                <p className="font-bold text-[#493449] text-xs text-center">
+                                <p className="font-bold text-[#2E193B] text-xs text-center">
                                   Click to upload photo
                                 </p>
                               </>
                             )}
                           </label>
-                          <div className="flex flex-col items-center justify-center p-3 bg-white rounded-xl border border-[#B7A1CC]/30 text-center">
-                            <span className="text-[10px] font-bold text-[#C49A55] uppercase tracking-wider mb-2">
+                          <div className="flex flex-col items-center justify-center p-3 bg-white rounded-xl border border-[#C9A0DC]/30 text-center">
+                            <span className="text-[10px] font-bold text-[#853DA6] uppercase tracking-wider mb-2">
                               Example Finished Art
                             </span>
                             <img
@@ -458,7 +458,7 @@ export const Commission = () => {
                               alt="Sample custom art"
                               width={201}
                               height={251}
-                              className="w-20 aspect-[4/5] object-cover rounded-lg border border-[#B7A1CC]/25"
+                              className="w-20 aspect-[4/5] object-cover rounded-lg border border-[#C9A0DC]/25"
                             />
                           </div>
                         </div>
@@ -466,8 +466,8 @@ export const Commission = () => {
                     ) : (
                       selectedGalleryArt &&
                       GALLERY_PREVIEWS[selectedGalleryArt] && (
-                        <div className="p-4 rounded-2xl bg-[#F2EDF7] border border-[#B7A1CC]/40 flex flex-col items-center gap-2">
-                          <p className="text-[10px] font-bold text-[#9B1843] uppercase tracking-widest">
+                        <div className="p-4 rounded-2xl bg-[#F3EBF7] border border-[#C9A0DC]/40 flex flex-col items-center gap-2">
+                          <p className="text-[10px] font-bold text-[#853DA6] uppercase tracking-widest">
                             Selected Masterpiece Preview
                           </p>
                           <img
@@ -475,7 +475,7 @@ export const Commission = () => {
                             alt={selectedGalleryArt}
                             className="max-h-44 rounded-xl object-contain border-2 border-white shadow-sm"
                           />
-                          <span className="text-xs font-bold text-[#493449]">{selectedGalleryArt}</span>
+                          <span className="text-xs font-bold text-[#2E193B]">{selectedGalleryArt}</span>
                         </div>
                       )
                     )}

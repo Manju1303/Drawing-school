@@ -98,10 +98,10 @@ export const JoinNow = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Enroll in Drawing &amp; Painting Classes – Join Rivya School of Arts, Tiruppur</title>
+        <title>Join Drawing &amp; Painting Classes | Rivya School of Arts</title>
         <meta
           name="description"
-          content="Apply online to join drawing, painting, portrait, or mandala classes at Rivya School of Arts in Perumanallur, Tiruppur. Choose kids, teens, or adult batches in studio or live online modes."
+          content="Enroll online for kids, teen & adult drawing, portrait, and painting classes at Rivya School of Arts, Tiruppur. Flexible studio and live online batches."
         />
         <meta
           name="keywords"

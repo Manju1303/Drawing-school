@@ -18,10 +18,10 @@ export const Gallery = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Art Gallery – Pencil Portraits, Paintings &amp; Studio Works | Rivya School of Arts</title>
+        <title>Art Gallery – Portraits &amp; Paintings | Rivya School of Arts</title>
         <meta
           name="description"
-          content="Browse the art gallery of Rivya School of Arts in Tiruppur featuring hyper-realistic pencil portraits, charcoal couple art, acrylic & canvas paintings, custom commissions, and studio sessions."
+          content="View pencil portraits, charcoal couple art, canvas paintings & studio sessions created at Rivya School of Arts in Perumanallur, Tiruppur."
         />
         <meta
           name="keywords"

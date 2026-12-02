@@ -46,10 +46,10 @@ export const Commission = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Order Custom Portrait &amp; Hand-Painted Artwork in Tiruppur | Rivya School of Arts</title>
+        <title>Custom Portrait &amp; Painting Orders | Rivya School of Arts</title>
         <meta
           name="description"
-          content="Order custom hand-drawn pencil portraits, charcoal couple sketches, oil & acrylic paintings, wedding gift portraits, and wall murals from Rivya School of Arts, Tiruppur. Delivered across India."
+          content="Order handcrafted pencil portraits, charcoal couple sketches, oil paintings & wall murals from Rivya School of Arts, Tiruppur. Delivered across India."
         />
         <meta
           name="keywords"

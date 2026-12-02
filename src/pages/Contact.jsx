@@ -40,10 +40,10 @@ const CONTACT_CARDS = [
 export const Contact = () => (
   <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
-      <title>Contact Rivya School of Arts – Perumanallur, Tiruppur | Timings, Phone &amp; Map</title>
+      <title>Contact Rivya School of Arts – Perumanallur, Tiruppur</title>
       <meta
         name="description"
-        content="Visit or contact Rivya School of Arts at KRK Complex, Perumanallur, Tiruppur. Call +91 95669 51629 or email rivyaartsschool17@gmail.com. Mon–Sat 6–9 PM, Sunday 10 AM–1 PM & 5–7 PM."
+        content="Visit Rivya School of Arts at KRK Complex, Perumanallur, Tiruppur or call +91 95669 51629. Evening weekday & Sunday batches for kids and adults."
       />
       <meta
         name="keywords"

@@ -37,10 +37,10 @@ export const Home = () => {
   return (
     <div className="bg-[#FAF7FC]">
       <Helmet>
-        <title>Rivya School of Arts – Drawing, Painting &amp; Portrait Classes in Tiruppur | Online &amp; Studio</title>
+        <title>Rivya School of Arts – Drawing &amp; Painting School Tiruppur</title>
         <meta
           name="description"
-          content="Join Rivya School of Arts in Perumanallur, Tiruppur for kids & adults drawing classes, oil & acrylic painting, portrait sketching, mandala art, and custom portrait commissions. Offline & live online batches."
+          content="Master sketching, portraits, oil painting & mandala art at Rivya School of Arts, Tiruppur. Inspiring studio & live online classes for kids and adults."
         />
         <meta
           name="keywords"

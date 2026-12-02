@@ -67,10 +67,10 @@ export const Courses = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Drawing &amp; Painting Courses in Tiruppur – Pencil, Portrait, Oil &amp; Mandala | Rivya School of Arts</title>
+        <title>Art Courses in Tiruppur – Drawing &amp; Painting | Rivya Arts</title>
         <meta
           name="description"
-          content="Explore 13 drawing, painting & skill courses at Rivya School of Arts, Tiruppur: Pencil Sketching, Portrait Art, Oil & Acrylic Painting, Mandala, Glass & Pot Painting, Mural, Mehandi & Handwriting. Online & offline."
+          content="Explore 13 drawing, portrait, oil & acrylic painting, mandala, glass, pot & mural courses at Rivya School of Arts, Tiruppur. Studio & online batches."
         />
         <meta
           name="keywords"

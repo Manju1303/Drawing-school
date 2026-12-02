@@ -7,10 +7,10 @@ import { SectionReveal } from '../components/MotionPrimitives';
 export const About = () => (
   <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
-      <title>About Rivya School of Arts – Drawing &amp; Painting Institute in Perumanallur, Tiruppur</title>
+      <title>About Rivya School of Arts – Fine Arts Studio, Tiruppur</title>
       <meta
         name="description"
-        content="Meet founder & lead artist Thrinethraa D S at Rivya School of Arts in Perumanallur, Tiruppur. Studio and live online drawing, sketching, portrait & painting classes for kids, teens & adults."
+        content="Discover Rivya School of Arts in Perumanallur, Tiruppur, founded by lead artist Thrinethraa D S. Creative drawing & painting training for all ages."
       />
       <meta
         name="keywords"

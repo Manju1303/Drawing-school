@@ -1,6 +1,7 @@
 import { HERO_MEDIA } from '../utils/assets';
 
 export const NAV_LINKS = [
+  { name: 'Home', path: '/' },
   { name: 'About', path: '/about' },
   { name: 'Courses', path: '/courses' },
   { name: 'Gallery', path: '/gallery' },

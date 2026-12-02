@@ -66,7 +66,7 @@ export const Navbar = () => {
             </div>
           </Link>
 
-          <div className="hidden lg:flex items-center gap-8 shrink-0">
+          <div className="hidden lg:flex items-center gap-6 xl:gap-8 shrink-0">
             {NAV_LINKS.map((link) => {
               const isActive = location.pathname === link.path;
               return (
@@ -146,17 +146,6 @@ export const Navbar = () => {
           </div>
 
           <nav aria-label="Mobile Menu Links" className="flex flex-col items-center gap-2 my-auto py-8">
-            <Link
-              to="/"
-              onClick={() => setIsMenuOpen(false)}
-              className={`w-full max-w-xs text-center py-3 px-4 rounded-2xl font-serif text-2xl transition-colors ${
-                location.pathname === '/'
-                  ? 'text-[#853DA6] bg-[#F3EBF7]'
-                  : 'text-[#2E193B] hover:text-[#853DA6] hover:bg-[#F3EBF7]/60'
-              }`}
-            >
-              Home
-            </Link>
             {NAV_LINKS.map((link) => {
               const isActive = location.pathname === link.path;
               return (

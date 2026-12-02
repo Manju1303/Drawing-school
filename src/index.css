@@ -178,12 +178,6 @@
     border-color: var(--lavender-dusty);
   }
 
-  .gold-badge {
-    background-color: rgba(196, 154, 85, 0.14);
-    border: 1px solid var(--border-gold);
-    color: #825e21;
-  }
-
   /* Standardized Interactive Buttons */
   .btn-primary {
     display: inline-flex;

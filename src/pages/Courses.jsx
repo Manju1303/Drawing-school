@@ -25,12 +25,6 @@ export const Courses = () => {
             : 'border border-[#B7A1CC]/40'
         }`}
       >
-        {course.isCert && (
-          <div className="bg-[#493449] text-[#FFFBF7] text-[11px] font-bold tracking-[0.14em] uppercase text-center py-2.5 px-4 border-b border-[#C49A55]/40">
-            Govt. Certified Course — MSME Approved
-          </div>
-        )}
-
         <div className="p-6 sm:p-7 flex-grow flex flex-col gap-4">
           <div
             className={`w-11 h-11 rounded-2xl flex items-center justify-center shrink-0 border ${
@@ -46,13 +40,7 @@ export const Courses = () => {
             {course.name}
           </h3>
 
-          <div
-            className={`inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full w-fit text-[11px] font-bold uppercase tracking-wider ${
-              course.isCert
-                ? 'gold-badge'
-                : 'bg-[#F2EDF7] text-[#9B1843]'
-            }`}
-          >
+          <div className="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full w-fit text-[11px] font-bold uppercase tracking-wider bg-[#F2EDF7] text-[#9B1843]">
             <span>{course.duration}</span>
             <span aria-hidden="true" className="opacity-40">&bull;</span>
             <span>{course.level}</span>
@@ -82,7 +70,7 @@ export const Courses = () => {
         <title>Rivya School of Arts – Art Courses in Tiruppur | Drawing, Painting, Portrait &amp; More</title>
         <meta
           name="description"
-          content="Explore certified drawing & painting courses at Rivya School of Arts, Tiruppur. Pencil Art, Oil Painting, Portrait, Mandala, Glass Painting, Mural Design, Mehandi, Handwriting & Spoken English. Offline & online for kids to adults."
+          content="Explore drawing & painting courses at Rivya School of Arts, Tiruppur. Pencil Art, Oil Painting, Portrait, Mandala, Glass Painting, Mural Design, Mehandi, Handwriting & Spoken English. Offline & online for kids to adults."
         />
         <meta
           name="keywords"
@@ -100,15 +88,12 @@ export const Courses = () => {
           </p>
         </div>
 
-        {/* Featured MSME Certificate Programs */}
+        {/* Featured Certificate Programs */}
         <div className="mb-14 bg-[#F2EDF7] rounded-[2rem] p-6 sm:p-8 lg:p-10 border border-[#B7A1CC]/35">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
             <h2 className="text-xl sm:text-2xl font-serif text-[#493449]">
-              Government MSME Certified Tracks
+              Structured Certificate Courses
             </h2>
-            <span className="gold-badge px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">
-              Official Certification
-            </span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {certifiedCourses.map((course, idx) => renderCard(course, idx))}

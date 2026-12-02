@@ -37,20 +37,20 @@ export const Home = () => {
   return (
     <div className="bg-[#FFFBF7]">
       <Helmet>
-        <title>Rivya School of Arts – Best Drawing &amp; Painting Classes in Tiruppur | MSME Registered</title>
+        <title>Rivya School of Arts – Best Drawing &amp; Painting Classes in Tiruppur</title>
         <meta
           name="description"
-          content="Rivya School of Arts is Tiruppur's MSME Government-registered art institute. Certified courses: pencil art, oil painting, portrait, mandala & more. Offline & online classes for kids and adults in Perumanallur, Tiruppur, Tamil Nadu."
+          content="Rivya School of Arts is a fine arts institute in Perumanallur, Tiruppur offering pencil art, oil painting, portrait, mandala & more. Offline & online classes for kids and adults."
         />
         <meta
           name="keywords"
-          content="drawing school tirupur, drawing classes tirupur, painting classes tirupur, art school tirupur, best drawing institute tirupur, Rivya School of Arts, MSME art school tirupur, pencil art classes tirupur, portrait classes tirupur, online drawing classes tirupur, art classes for kids tirupur, drawing school perumanallur, painting school perumanallur, art institute tamil nadu, MSME certified drawing school, Udyam registered art school, fine art school tirupur"
+          content="drawing school tirupur, drawing classes tirupur, painting classes tirupur, art school tirupur, best drawing institute tirupur, Rivya School of Arts, pencil art classes tirupur, portrait classes tirupur, online drawing classes tirupur, art classes for kids tirupur, drawing school perumanallur, painting school perumanallur, art institute tamil nadu, fine art school tirupur"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/" />
         <meta property="og:title" content="Rivya School of Arts – Drawing &amp; Painting in Tiruppur" />
         <meta
           property="og:description"
-          content="MSME Govt-registered fine art institute in Tiruppur. Drawing, painting, portrait & mandala courses for all ages."
+          content="Fine arts institute in Tiruppur offering drawing, painting, portrait & mandala courses for all ages."
         />
         <meta property="og:url" content="https://rivyaschoolofarts.com/" />
       </Helmet>
@@ -64,7 +64,7 @@ export const Home = () => {
               <div className="lg:col-span-6 flex flex-col items-start">
                 <div className="flex items-center gap-3 mb-5">
                   <span className="gold-rule" aria-hidden="true" />
-                  <span className="eyebrow">MSME Registered · Tiruppur</span>
+                  <span className="eyebrow">Fine Arts Institute · Tiruppur</span>
                 </div>
 
                 <h1 className="heading-hero text-[#493449] mb-5">
@@ -441,7 +441,7 @@ export const Home = () => {
                 Nurturing Artists in Perumanallur, Tiruppur
               </h2>
               <p className="text-base text-[#493449]/85 leading-relaxed mb-4 max-w-2xl">
-                Rivya School of Arts is an officially MSME-registered fine arts institute founded by lead artist Thrinethraa D S at Oeuvre World. Through both studio and live online sessions, students build mastery from foundational sketching to portraits, oil painting, and traditional arts.
+                Rivya School of Arts is a dedicated fine arts institute founded by lead artist Thrinethraa D S at Oeuvre World. Through both studio and live online sessions, students build mastery from foundational sketching to portraits, oil painting, and traditional arts.
               </p>
 
               <blockquote className="my-7 p-6 rounded-2xl bg-white border-l-4 border-[#C49A55] shadow-[var(--shadow-card)]">
@@ -477,7 +477,7 @@ export const Home = () => {
                   Enquire About Classes or Commissions
                 </h2>
                 <p className="text-sm sm:text-base text-[#493449]/80 mb-6 max-w-xl leading-relaxed">
-                  Visit our studio in Perumanallur, Tiruppur or connect with us directly for batch timings, certified courses, and custom artwork orders.
+                  Visit our studio in Perumanallur, Tiruppur or connect with us directly for batch timings, art courses, and custom artwork orders.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-[#493449]">
                   <a href="tel:+919566951629" className="flex items-center gap-3 hover:text-[#9B1843] transition-colors">

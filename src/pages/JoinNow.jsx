@@ -101,7 +101,7 @@ export const JoinNow = () => {
         <title>Rivya School of Arts – Enquire &amp; Enroll Now | Join RSA Today</title>
         <meta
           name="description"
-          content="Enroll now in Rivya School of Arts, Tiruppur's MSME government-registered fine arts institute. Complete the enrollment form to start your art journey."
+          content="Enroll now in Rivya School of Arts, Tiruppur's fine arts institute. Complete the enrollment form to start your art journey."
         />
         <meta
           name="keywords"
@@ -380,7 +380,7 @@ export const JoinNow = () => {
                     </div>
                     <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-3 text-xs font-semibold text-[#493449]/80">
                       <span>✓ Personal Artist Mentorship</span>
-                      <span>✓ MSME Certificate</span>
+                      <span>✓ Structured Curriculum</span>
                       <span>✓ Art Material Guidance</span>
                     </div>
                   </div>
@@ -397,9 +397,6 @@ export const JoinNow = () => {
               <div className="flex items-center justify-between gap-2">
                 <span className="text-xs font-bold uppercase tracking-widest text-[#9B1843]">
                   RSA Tiruppur
-                </span>
-                <span className="gold-badge px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
-                  MSME Approved
                 </span>
               </div>
 
@@ -420,13 +417,13 @@ export const JoinNow = () => {
                   Start Your Art Journey
                 </h2>
                 <p className="text-sm text-[#493449]/80 leading-relaxed">
-                  Join Tiruppur's government-approved fine arts institute. Our courses are structured to build skills from fundamental shapes to professional portrait creations.
+                  Join Tiruppur's fine arts institute. Our courses are structured to build skills from fundamental shapes to professional portrait creations.
                 </p>
               </div>
 
               <div className="flex flex-col gap-3 border-t border-[#B7A1CC]/35 pt-5">
                 {[
-                  'Official Government MSME Certificate',
+                  'Structured Multi-Level Curriculum',
                   'Personal 1-on-1 Artist Mentorship',
                   'Practice Material & Kit Guidance',
                   'Flexible Weekday & Weekend Batches',

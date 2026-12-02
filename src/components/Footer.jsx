@@ -25,7 +25,7 @@ export const Footer = () => {
                   Rivya School of Arts
                 </span>
                 <span className="text-[10px] uppercase tracking-[0.16em] text-[#C49A55] font-semibold">
-                  MSME Govt. Registered
+                  Fine Arts Institute
                 </span>
               </div>
             </Link>

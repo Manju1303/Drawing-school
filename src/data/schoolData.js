@@ -32,8 +32,8 @@ export const HERO_SLIDES = [
 export const WHY_RIVYA = [
   {
     iconKey: 'award',
-    title: 'MSME Govt. Registered',
-    desc: 'Officially registered fine arts institute under the Ministry of MSME issuing recognized completion certificates.',
+    title: 'Structured Curriculum',
+    desc: 'Step-by-step guidance from foundational sketching to portraiture, canvas painting, and traditional arts.',
   },
   {
     iconKey: 'brush',
@@ -81,8 +81,8 @@ export const FEATURED_PROGRAMMES = [
     link: '/courses',
   },
   {
-    title: 'MSME Certificate Tracks',
-    desc: 'Structured 3-Month Basic, 6-Month Intermediate, and 1-Year Advance Government-certified programmes.',
+    title: 'Multi-Level Certificate Tracks',
+    desc: 'Structured 3-Month Basic, 6-Month Intermediate, and 1-Year Advance fine arts programmes.',
     image: '/optimized/group_students.webp',
     fallback: '/group_students.jpg',
     width: 739,
@@ -101,9 +101,9 @@ export const COURSES_LIST = [
   { name: 'Advanced Painting (Oil/Acrylic)', duration: '3+ Months', level: 'Advanced', iconKey: 'palette', desc: 'Professional techniques in oil and acrylic mediums.', price: '₹1,000/mo', isCert: false },
   { name: 'Portrait Art (Pencil/Charcoal)', duration: '2–4 Months', level: 'Semi-Pro', iconKey: 'users', desc: 'Master hyper-realistic portraiture with pencil and charcoal.', price: '₹1,000/mo', isCert: false },
   { name: 'Mural Design', duration: '2 Months', level: 'Expert', iconKey: 'palette', desc: 'Learn to create large-scale artworks on walls and interiors.', price: '₹1,000/mo', isCert: false },
-  { name: 'Certificate Course (Basic)', duration: '3 Months', level: 'Govt. Certified', iconKey: 'star', desc: 'Covers Glass Painting, Pot Painting, Basic Sketching, Water Color & Fabric Painting.', price: '₹5,000 total', isCert: true },
-  { name: 'Certificate Course (Intermediate)', duration: '6 Months', level: 'Govt. Certified', iconKey: 'star', desc: 'Includes all Basic courses plus Illustration, Pen Drawing, and more advanced techniques.', price: '₹10,000 total', isCert: true },
-  { name: 'Certificate Course (Advance)', duration: '1 Year', level: 'Govt. Certified', iconKey: 'star', desc: 'Complete mastery including Portraits, Oil Painting, and Mural Painting.', price: '₹15,000 total', isCert: true },
+  { name: 'Certificate Course (Basic)', duration: '3 Months', level: 'Basic Track', iconKey: 'star', desc: 'Covers Glass Painting, Pot Painting, Basic Sketching, Water Color & Fabric Painting.', price: '₹5,000 total', isCert: true },
+  { name: 'Certificate Course (Intermediate)', duration: '6 Months', level: 'Intermediate Track', iconKey: 'star', desc: 'Includes all Basic courses plus Illustration, Pen Drawing, and more advanced techniques.', price: '₹10,000 total', isCert: true },
+  { name: 'Certificate Course (Advance)', duration: '1 Year', level: 'Advance Track', iconKey: 'star', desc: 'Complete mastery including Portraits, Oil Painting, and Mural Painting.', price: '₹15,000 total', isCert: true },
   { name: 'Spoken English Class', duration: '2–3 Months', level: 'All Ages', iconKey: 'users', desc: 'Gain confidence and fluency with our comprehensive spoken English training.', price: 'From ₹1,000', isCert: false },
 ];
 
@@ -120,8 +120,8 @@ export const GALLERY_CATEGORIES = ['All', 'Pencil', 'Portrait', 'Artistic', 'Com
 
 export const FAQS = [
   {
-    q: 'Are certificates government MSME recognized?',
-    a: 'Yes! Rivya School of Arts is an officially MSME registered institute. Upon successful completion of any Certificate course (Basic, Intermediate, or Advanced), students receive an official MSME-approved certificate.',
+    q: 'Are course completion certificates provided?',
+    a: 'Yes! Upon successful completion of any Certificate Course (Basic, Intermediate, or Advance), students receive a course completion certificate from Rivya School of Arts.',
   },
   {
     q: 'Are art kits and practice materials provided in class?',

@@ -21,7 +21,7 @@ export const Gallery = () => {
         <title>Rivya School of Arts – Art Gallery | Student Works &amp; Portraits, Tiruppur</title>
         <meta
           name="description"
-          content="View the art gallery of Rivya School of Arts – Tiruppur's MSME-registered drawing institute. Pencil portraits, oil paintings, charcoal art, mandala designs and custom commissions by our students and lead artist."
+          content="View the art gallery of Rivya School of Arts – Tiruppur's fine arts institute. Pencil portraits, oil paintings, charcoal art, mandala designs and custom commissions by our students and lead artist."
         />
         <meta
           name="keywords"

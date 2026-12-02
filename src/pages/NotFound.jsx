@@ -6,6 +6,7 @@ export const NotFound = () => (
   <div className="bg-[#FAF7FC] min-h-screen page-shell flex items-center">
     <Helmet>
       <title>Page Not Found – Rivya School of Arts</title>
+      <meta name="robots" content="noindex, follow" />
     </Helmet>
     <section className="container section-space text-center max-w-xl mx-auto">
       <p className="eyebrow mb-3">404 Error</p>

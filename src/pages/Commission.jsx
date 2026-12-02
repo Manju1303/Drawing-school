@@ -46,16 +46,21 @@ export const Commission = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Rivya School of Arts – Order Custom Painting | Portrait Commission</title>
+        <title>Order Custom Portrait &amp; Hand-Painted Artwork in Tiruppur | Rivya School of Arts</title>
         <meta
           name="description"
-          content="Order a custom hand-painted portrait or painting from Rivya School of Arts, Tiruppur. Pencil, charcoal, oil & acrylic commissions for gifts, family portraits, and art collectors. Delivered across Tamil Nadu and India."
+          content="Order custom hand-drawn pencil portraits, charcoal couple sketches, oil & acrylic paintings, wedding gift portraits, and wall murals from Rivya School of Arts, Tiruppur. Delivered across India."
         />
         <meta
           name="keywords"
-          content="custom portrait tirupur, painting commission tirupur, hand-painted portrait tirupur, portrait gift tirupur, custom painting order tirupur, oil painting commission tirupur, pencil portrait commission, charcoal portrait tirupur, art commission india, buy painting tirupur, Rivya School of Arts commission"
+          content="custom portrait Tiruppur, order pencil portrait online, handmade portrait gift, couple portrait drawing, wedding gift painting, oil painting commission India, charcoal portrait artist Tiruppur, wall mural artist Tiruppur, buy custom painting online, Rivya School of Arts commission"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/commission" />
+        <meta property="og:title" content="Order Custom Portrait &amp; Painting | Rivya School of Arts" />
+        <meta property="og:description" content="Commission custom pencil portraits, oil paintings, couple artworks, and wall murals crafted by Thrinethraa D S. Delivered across Tamil Nadu & India." />
+        <meta property="og:url" content="https://rivyaschoolofarts.com/commission" />
+        <meta name="twitter:title" content="Order Custom Portrait &amp; Painting | Rivya School of Arts" />
+        <meta name="twitter:description" content="Handcrafted pencil, charcoal, and oil portrait commissions delivered across India." />
       </Helmet>
 
       <section className="container section-space">

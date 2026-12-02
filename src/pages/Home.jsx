@@ -37,22 +37,24 @@ export const Home = () => {
   return (
     <div className="bg-[#FAF7FC]">
       <Helmet>
-        <title>Rivya School of Arts – Best Drawing &amp; Painting Classes in Tiruppur</title>
+        <title>Rivya School of Arts – Drawing, Painting &amp; Portrait Classes in Tiruppur | Online &amp; Studio</title>
         <meta
           name="description"
-          content="Rivya School of Arts is a fine arts institute in Perumanallur, Tiruppur offering pencil art, oil painting, portrait, mandala & more. Offline & online classes for kids and adults."
+          content="Join Rivya School of Arts in Perumanallur, Tiruppur for kids & adults drawing classes, oil & acrylic painting, portrait sketching, mandala art, and custom portrait commissions. Offline & live online batches."
         />
         <meta
           name="keywords"
-          content="drawing school tirupur, drawing classes tirupur, painting classes tirupur, art school tirupur, best drawing institute tirupur, Rivya School of Arts, pencil art classes tirupur, portrait classes tirupur, online drawing classes tirupur, art classes for kids tirupur, drawing school perumanallur, painting school perumanallur, art institute tamil nadu, fine art school tirupur"
+          content="Rivya School of Arts, drawing classes Tiruppur, painting classes Tiruppur, art school Tiruppur, drawing school Perumanallur, art classes near me, best drawing classes in Tiruppur, kids drawing classes Tiruppur, pencil drawing classes, portrait drawing classes, oil painting classes, acrylic painting classes, mandala art classes, glass painting classes, pot painting classes, summer drawing camp Tiruppur, online drawing classes Tamil Nadu, custom pencil portrait Tiruppur"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/" />
-        <meta property="og:title" content="Rivya School of Arts – Drawing &amp; Painting in Tiruppur" />
+        <meta property="og:title" content="Rivya School of Arts – Drawing, Painting &amp; Portrait Classes in Tiruppur" />
         <meta
           property="og:description"
-          content="Fine arts institute in Tiruppur offering drawing, painting, portrait & mandala courses for all ages."
+          content="Studio & live online drawing, oil painting, mandala, and portrait classes for kids, teens & adults in Perumanallur, Tiruppur."
         />
         <meta property="og:url" content="https://rivyaschoolofarts.com/" />
+        <meta name="twitter:title" content="Rivya School of Arts – Drawing &amp; Painting Classes in Tiruppur" />
+        <meta name="twitter:description" content="Studio & live online drawing, painting, portrait & mandala classes for all ages in Perumanallur, Tiruppur." />
       </Helmet>
 
       {/* B. Hero Section – Editorial Split on Light Lavender Rounded Canvas */}

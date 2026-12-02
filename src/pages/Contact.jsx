@@ -40,16 +40,21 @@ const CONTACT_CARDS = [
 export const Contact = () => (
   <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
-      <title>Rivya School of Arts – Contact Us | Drawing Classes in Perumanallur, Tiruppur</title>
+      <title>Contact Rivya School of Arts – Perumanallur, Tiruppur | Timings, Phone &amp; Map</title>
       <meta
         name="description"
-        content="Contact Rivya School of Arts in Perumanallur, Tiruppur. Call +91 95669 51629 or email rivyaartsschool17@gmail.com. Located at KRK Complex, Perumanallur. Mon–Sat 6–9 PM, Sunday 10 AM–1 PM & 5–7 PM."
+        content="Visit or contact Rivya School of Arts at KRK Complex, Perumanallur, Tiruppur. Call +91 95669 51629 or email rivyaartsschool17@gmail.com. Mon–Sat 6–9 PM, Sunday 10 AM–1 PM & 5–7 PM."
       />
       <meta
         name="keywords"
-        content="contact Rivya School of Arts, drawing classes contact tirupur, art school phone number tirupur, art school address tirupur, KRK complex perumanallur, Rivya School of Arts phone, art classes near me tirupur, drawing classes near perumanallur"
+        content="contact Rivya School of Arts, drawing classes Perumanallur address, art school phone number Tiruppur, KRK Complex Perumanallur, drawing classes near me Tiruppur, painting classes timings Tiruppur"
       />
       <link rel="canonical" href="https://rivyaschoolofarts.com/contact" />
+      <meta property="og:title" content="Contact Rivya School of Arts – Perumanallur, Tiruppur" />
+      <meta property="og:description" content="Studio location, Google Maps directions, class timings, and direct phone/email contact for Rivya School of Arts in Tiruppur." />
+      <meta property="og:url" content="https://rivyaschoolofarts.com/contact" />
+      <meta name="twitter:title" content="Contact Rivya School of Arts – Tiruppur" />
+      <meta name="twitter:description" content="KRK Complex, Perumanallur, Tiruppur · Call +91 95669 51629." />
     </Helmet>
 
     <section className="container section-space">

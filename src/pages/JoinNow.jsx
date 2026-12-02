@@ -98,16 +98,21 @@ export const JoinNow = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Rivya School of Arts – Enquire &amp; Enroll Now | Join RSA Today</title>
+        <title>Enroll in Drawing &amp; Painting Classes – Join Rivya School of Arts, Tiruppur</title>
         <meta
           name="description"
-          content="Enroll now in Rivya School of Arts, Tiruppur's fine arts institute. Complete the enrollment form to start your art journey."
+          content="Apply online to join drawing, painting, portrait, or mandala classes at Rivya School of Arts in Perumanallur, Tiruppur. Choose kids, teens, or adult batches in studio or live online modes."
         />
         <meta
           name="keywords"
-          content="enroll drawing classes tirupur, join art school perumanallur, art class registration tirupur, Rivya School of Arts admission"
+          content="enroll drawing classes Tiruppur, join art school Perumanallur, drawing class admission Tiruppur, kids painting class registration, online drawing class enrollment, Rivya School of Arts fees, art class enquiry Tiruppur"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/join" />
+        <meta property="og:title" content="Join Rivya School of Arts – Course Enrollment" />
+        <meta property="og:description" content="Enroll in studio or live online drawing, portrait, oil painting & craft classes for kids, teens, and adults." />
+        <meta property="og:url" content="https://rivyaschoolofarts.com/join" />
+        <meta name="twitter:title" content="Enroll at Rivya School of Arts – Tiruppur" />
+        <meta name="twitter:description" content="Quick online enrollment for drawing and painting classes in Tiruppur & online." />
       </Helmet>
 
       <section className="container section-space">

@@ -67,16 +67,21 @@ export const Courses = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Rivya School of Arts – Art Courses in Tiruppur | Drawing, Painting, Portrait &amp; More</title>
+        <title>Drawing &amp; Painting Courses in Tiruppur – Pencil, Portrait, Oil &amp; Mandala | Rivya School of Arts</title>
         <meta
           name="description"
-          content="Explore drawing & painting courses at Rivya School of Arts, Tiruppur. Pencil Art, Oil Painting, Portrait, Mandala, Glass Painting, Mural Design, Mehandi, Handwriting & Spoken English. Offline & online for kids to adults."
+          content="Explore 13 drawing, painting & skill courses at Rivya School of Arts, Tiruppur: Pencil Sketching, Portrait Art, Oil & Acrylic Painting, Mandala, Glass & Pot Painting, Mural, Mehandi & Handwriting. Online & offline."
         />
         <meta
           name="keywords"
-          content="drawing courses tirupur, painting courses tirupur, mandala art classes tirupur, glass painting tirupur, portrait art tirupur, oil painting classes tirupur, art certificate course tirupur, children art classes tirupur, adult art courses tirupur, mural design tirupur, mehandi design course tirupur, handwriting improvement tirupur, spoken english tirupur, online art courses tamil nadu, acrylic painting tirupur, charcoal portrait tirupur, fabric painting tirupur, watercolor painting tirupur, pot painting tirupur"
+          content="drawing courses Tiruppur, painting courses Tiruppur, pencil drawing classes, portrait art course, charcoal portrait classes, oil painting classes Tiruppur, acrylic painting course, mandala art classes, glass painting classes, pot painting course, mural design classes, mehandi design course Tiruppur, handwriting improvement classes, spoken english Tiruppur, kids art classes Tiruppur, online drawing classes India"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/courses" />
+        <meta property="og:title" content="Art Courses – Drawing, Painting, Portrait &amp; Craft | Rivya School of Arts" />
+        <meta property="og:description" content="Explore pencil sketching, portrait art, oil & acrylic painting, mandala, glass painting, pot painting, mural & handwriting courses in Tiruppur and online." />
+        <meta property="og:url" content="https://rivyaschoolofarts.com/courses" />
+        <meta name="twitter:title" content="Drawing &amp; Painting Courses | Rivya School of Arts, Tiruppur" />
+        <meta name="twitter:description" content="13 drawing, painting, craft & skill courses available offline in Tiruppur and live online." />
       </Helmet>
 
       <section className="container section-space">

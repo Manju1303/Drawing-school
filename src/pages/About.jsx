@@ -7,16 +7,21 @@ import { SectionReveal } from '../components/MotionPrimitives';
 export const About = () => (
   <div className="bg-[#FAF7FC] min-h-screen page-shell">
     <Helmet>
-      <title>Rivya School of Arts – About Us | Fine Arts Institute, Tiruppur</title>
+      <title>About Rivya School of Arts – Drawing &amp; Painting Institute in Perumanallur, Tiruppur</title>
       <meta
         name="description"
-        content="Rivya School of Arts – fine arts institute in Perumanallur, Tiruppur. Founded by artist Thrinethraa D S. Drawing and painting courses for all ages."
+        content="Meet founder & lead artist Thrinethraa D S at Rivya School of Arts in Perumanallur, Tiruppur. Studio and live online drawing, sketching, portrait & painting classes for kids, teens & adults."
       />
       <meta
         name="keywords"
-        content="about Rivya School of Arts, Thrinethraa D S artist tirupur, Oeuvre World tirupur, fine arts institute perumanallur, best art teacher tirupur, art school history tirupur, who founded Rivya School of Arts"
+        content="about Rivya School of Arts, Thrinethraa D S artist Tiruppur, Oeuvre World Tiruppur, fine arts institute Perumanallur, best art teacher Tiruppur, drawing teacher Tiruppur, art academy Tiruppur, drawing classes near me Tiruppur"
       />
       <link rel="canonical" href="https://rivyaschoolofarts.com/about" />
+      <meta property="og:title" content="About Rivya School of Arts – Tiruppur" />
+      <meta property="og:description" content="Founded by lead artist Thrinethraa D S in Perumanallur, Tiruppur. Studio and online fine arts classes for all age groups." />
+      <meta property="og:url" content="https://rivyaschoolofarts.com/about" />
+      <meta name="twitter:title" content="About Rivya School of Arts – Tiruppur" />
+      <meta name="twitter:description" content="Founded by lead artist Thrinethraa D S in Perumanallur, Tiruppur." />
     </Helmet>
 
     <section className="container section-space">

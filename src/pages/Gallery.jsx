@@ -18,16 +18,21 @@ export const Gallery = () => {
   return (
     <div className="bg-[#FAF7FC] min-h-screen page-shell">
       <Helmet>
-        <title>Rivya School of Arts – Art Gallery | Student Works &amp; Portraits, Tiruppur</title>
+        <title>Art Gallery – Pencil Portraits, Paintings &amp; Studio Works | Rivya School of Arts</title>
         <meta
           name="description"
-          content="View the art gallery of Rivya School of Arts – Tiruppur's fine arts institute. Pencil portraits, oil paintings, charcoal art, mandala designs and custom commissions by our students and lead artist."
+          content="Browse the art gallery of Rivya School of Arts in Tiruppur featuring hyper-realistic pencil portraits, charcoal couple art, acrylic & canvas paintings, custom commissions, and studio sessions."
         />
         <meta
           name="keywords"
-          content="art gallery tirupur, pencil portrait tirupur, student art tirupur, oil painting gallery tirupur, charcoal art tirupur, mandala art gallery tirupur, commissioned portrait tirupur, Rivya School of Arts gallery, fine art works tirupur, portrait artist tirupur"
+          content="art gallery Tiruppur, pencil portrait gallery, charcoal couple portrait, acrylic canvas painting, student artworks Tiruppur, portrait artist Tiruppur, Rivya School of Arts gallery, fine art works Tamil Nadu"
         />
         <link rel="canonical" href="https://rivyaschoolofarts.com/gallery" />
+        <meta property="og:title" content="Art Gallery | Rivya School of Arts, Tiruppur" />
+        <meta property="og:description" content="Explore hyper-realistic pencil portraits, charcoal art, acrylic paintings, and studio sessions from Rivya School of Arts." />
+        <meta property="og:url" content="https://rivyaschoolofarts.com/gallery" />
+        <meta name="twitter:title" content="Art Gallery | Rivya School of Arts, Tiruppur" />
+        <meta name="twitter:description" content="Pencil portraits, oil & acrylic paintings, and custom commissions from Rivya School of Arts." />
       </Helmet>
 
       <section className="container section-space">

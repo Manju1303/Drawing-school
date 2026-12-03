@@ -40,8 +40,13 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
-      - name: Enable SPA routing on GitHub Pages
-        run: cp dist/index.html dist/404.html
+      - name: Enable SPA routing and 200 OK route entries on GitHub Pages
+        run: |
+          cp dist/index.html dist/404.html
+          for route in about courses gallery commission contact join; do
+            mkdir -p "dist/$route"
+            cp dist/index.html "dist/$route/index.html"
+          done
       - name: Setup Pages
         uses: actions/configure-pages@v4
       - name: Upload artifact

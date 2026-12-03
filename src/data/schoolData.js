@@ -93,15 +93,15 @@ export const FEATURED_PROGRAMMES = [
 ];
 
 export const COURSES_LIST = [
-  { name: 'Basic Drawing & Sketching', duration: '1–3 Months', level: 'Beginner', iconKey: 'palette', desc: 'Learn fundamentals of drawing and sketching from scratch.', price: '₹1,000/mo', isCert: false },
-  { name: 'Mandala Art', duration: '1 Month', level: 'Intermediate', iconKey: 'sparkles', desc: 'Master the intricate patterns and geometric symmetry of Mandala.', price: '₹1,200/mo', isCert: false },
-  { name: 'Glass Painting', duration: '1 Month', level: 'All Ages', iconKey: 'info', desc: 'Vibrant techniques for painting on glass surfaces.', price: '₹1,000/mo', isCert: false },
-  { name: 'Pot Painting', duration: '1 Month', level: 'Creative', iconKey: 'palette', desc: 'Traditional and modern pot decoration techniques.', price: '₹1,000/mo', isCert: false },
+  { name: 'Basic Drawing & Sketching', duration: '1–3 Months', level: 'Beginner', iconKey: 'palette', desc: 'Learn fundamentals of drawing and sketching from scratch.', price: '₹1,000/mon', isCert: false },
+  { name: 'Mandala Art', duration: '1 Month', level: 'Intermediate', iconKey: 'sparkles', desc: 'Master the intricate patterns and geometric symmetry of Mandala.', price: '₹1,200/mon', isCert: false },
+  { name: 'Glass Painting', duration: '1 Month', level: 'All Ages', iconKey: 'info', desc: 'Vibrant techniques for painting on glass surfaces.', price: '₹1,000/mon', isCert: false },
+  { name: 'Pot Painting', duration: '1 Month', level: 'Creative', iconKey: 'palette', desc: 'Traditional and modern pot decoration techniques.', price: '₹1,000/mon', isCert: false },
   { name: 'Handwriting Improvement', duration: '1–2 Months', level: 'Kids/Adults', iconKey: 'users', desc: 'Improve your handwriting and calligraphy skills.', price: 'From ₹800', isCert: false },
-  { name: 'Mehandi Design', duration: '1 Month', level: 'Specialized', iconKey: 'palette', desc: 'Learn traditional and modern Henna/Mehandi patterns.', price: '₹1,500/mo', isCert: false },
-  { name: 'Advanced Painting (Oil/Acrylic)', duration: '3+ Months', level: 'Advanced', iconKey: 'palette', desc: 'Professional techniques in oil and acrylic mediums.', price: '₹1,000/mo', isCert: false },
-  { name: 'Portrait Art (Pencil/Charcoal)', duration: '2–4 Months', level: 'Semi-Pro', iconKey: 'users', desc: 'Master hyper-realistic portraiture with pencil and charcoal.', price: '₹1,000/mo', isCert: false },
-  { name: 'Mural Design', duration: '2 Months', level: 'Expert', iconKey: 'palette', desc: 'Learn to create large-scale artworks on walls and interiors.', price: '₹1,000/mo', isCert: false },
+  { name: 'Mehandi Design', duration: '1 Month', level: 'Specialized', iconKey: 'palette', desc: 'Learn traditional and modern Henna/Mehandi patterns.', price: '₹1,500/mon', isCert: false },
+  { name: 'Advanced Painting (Oil/Acrylic)', duration: '3+ Months', level: 'Advanced', iconKey: 'palette', desc: 'Professional techniques in oil and acrylic mediums.', price: '₹1,000/mon', isCert: false },
+  { name: 'Portrait Art (Pencil/Charcoal)', duration: '2–4 Months', level: 'Semi-Pro', iconKey: 'users', desc: 'Master hyper-realistic portraiture with pencil and charcoal.', price: '₹1,000/mon', isCert: false },
+  { name: 'Mural Design', duration: '2 Months', level: 'Expert', iconKey: 'palette', desc: 'Learn to create large-scale artworks on walls and interiors.', price: '₹1,000/mon', isCert: false },
   { name: 'Certificate Course (Basic)', duration: '3 Months', level: 'Basic Track', iconKey: 'star', desc: 'Covers Glass Painting, Pot Painting, Basic Sketching, Water Color & Fabric Painting.', price: '₹5,000 total', isCert: true },
   { name: 'Certificate Course (Intermediate)', duration: '6 Months', level: 'Intermediate Track', iconKey: 'star', desc: 'Includes all Basic courses plus Illustration, Pen Drawing, and more advanced techniques.', price: '₹10,000 total', isCert: true },
   { name: 'Certificate Course (Advance)', duration: '1 Year', level: 'Advance Track', iconKey: 'star', desc: 'Complete mastery including Portraits, Oil Painting, and Mural Painting.', price: '₹15,000 total', isCert: true },
